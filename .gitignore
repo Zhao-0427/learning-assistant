@@ -1,0 +1,17 @@
+target/
+v3/target/
+.runtime/
+.local/
+tmp/
+.env*
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.pem
+*.key
+backups/
+*.log
+.venv/
+node_modules/
